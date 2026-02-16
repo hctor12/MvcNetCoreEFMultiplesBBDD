@@ -1,0 +1,43 @@
+﻿@model MvcNetCoreEFMultiplesBBDD.Models.EmpleadoView
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<h1>Create Employee</h1>
+
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create" method="post">
+            <div class="form-group">
+                <label for="apellido" class="control-label">Apellido</label>
+                <input type="text" name="apellido" class="form-control" required />
+            </div>
+            <div class="form-group">
+                <label for="oficio" class="control-label">Oficio</label>
+                <input type="text" name="oficio" class="form-control" required />
+            </div>
+            <div class="form-group">
+                <label for="dir" class="control-label">Director</label>
+                <input type="number" name="dir" class="form-control" required />
+            </div>
+            <div class="form-group">
+                <label for="salario" class="control-label">Salario</label>
+                <input type="number" name="salario" class="form-control" required />
+            </div>
+            <div class="form-group">
+                <label for="comision" class="control-label">Comisión</label>
+                <input type="number" name="comision" class="form-control" required />
+            </div>
+            <div class="form-group">
+                <label for="nombreDep" class="control-label">Nombre Departamento</label>
+                <input type="text" name="nombreDep" class="form-control" required />
+            </div>
+            <div class="form-group mt-3">
+                <input type="submit" value="Create" class="btn btn-primary" />
+                <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+            </div>
+        </form>
+    </div>
+</div>
